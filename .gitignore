@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.Python
+env/
+venv/
+.venv/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.cover
+.hypothesis/
+.tox/
+
+# ECHO specific - Security sensitive files
+.echo/                    # User data directory (config, keys, findings, audit logs)
+*.key                     # HMAC keys
+*_findings.json           # Scan findings (may contain sensitive data)
+*_report.html             # HTML reports (may contain sensitive data)
+*_report.md               # Markdown reports
+*_report.txt              # Text reports
+*_report.json             # JSON reports
+audit.log                 # Audit logs
+config.json               # Target authorization lists
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.vscode-test/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup

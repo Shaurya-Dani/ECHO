@@ -1,0 +1,16 @@
+# ECHO - Python VAPT Toolkit
+# Core dependencies
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.1
+
+# Network operations (stdlib mostly, but keeping requests for future web checks)
+requests>=2.31.0
+
+# IP address handling with CIDR support
+ipaddress  # stdlib, but explicit for clarity
+
+# Windows ACL support (Windows only, but harmless on Unix)
+pywin32>=306; sys_platform == 'win32'
